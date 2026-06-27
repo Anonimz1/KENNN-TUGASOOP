@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/view/DASHBOARD.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/view/FormDosen.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/view/FormMahasiswa.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/controller/AuthController.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/dao/UserDAO.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/view/LoginForm.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/view/SignInForm.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/config/Koneksi.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/view/FormMatakuliah.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/dao/MatakuliahDAO.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/controller/MatakuliahController.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/view/INPUTNL.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/controller/DosenController.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/controller/KrsController.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/controller/MahasiswaController.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/dao/KrsDAO.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/dao/LecturerDAO.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/dao/MahasiswaDAO.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/dao/StudentDAO.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/model/Course.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/model/KRS.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/model/Lecturer.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/model/Matakuliah.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/model/Person.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/model/Student.java</file>
+            <file>file:/C:/Users/LENOVO/Documents/NetBeansProjects/JavaApplication9/src/siakad/model/User.java</file>
+        </group>
+    </open-files>
+</project-private>
